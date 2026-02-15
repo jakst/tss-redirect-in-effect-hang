@@ -1,0 +1,25 @@
+{
+	"name": "tss-redirect-in-effect-hang",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev --port 3000",
+		"build": "vite build",
+		"start": "node .output/server/index.mjs",
+		"preview": "vite preview",
+		"test": "vitest run"
+	},
+	"dependencies": {
+		"@tailwindcss/vite": "4.1.18",
+		"@tanstack/solid-router": "1.160.0",
+		"@tanstack/solid-router-ssr-query": "1.160.0",
+		"@tanstack/solid-start": "1.160.0",
+		"solid-js": "1.9.11",
+		"tss-redirect-in-effect-hang2": "link:"
+	},
+	"devDependencies": {
+		"typescript": "5.9.3",
+		"vite": "7.3.1",
+		"vite-plugin-solid": "2.11.10"
+	}
+}
